@@ -629,3 +629,30 @@ updatedat :"x",
   }
   ];
   
+
+  export interface DV05OTH_AS4 {
+id           :string;
+cnttyp       :string;
+ocnt         :string;
+opremi       :string;
+createdat    :string;
+updatedat    :string;
+	  
+}
+
+
+
+
+export const DV05OTH_AS4List: DV05OTH_AS4[] = [
+  {             
+id           :"x",
+cnttyp       :"x",
+ocnt         :"x",
+opremi       :"x",
+createdat    :"x",
+updatedat    :"x",
+	 
+   
+  }
+  ];
+  
