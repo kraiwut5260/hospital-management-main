@@ -1811,9 +1811,43 @@ srelation       :"x",
 smobile         :"x",
 createdat       :"x",
 updatedat       :"x",
+  }
+  ];
+  
+
+  
+  export interface FI02CLOP_AS4 {
+id            :string
+usrnme        :string
+poltype       :string
+chdrnum       :string
+cnttype       :string
+expdat        :string
+claim         :string
+createdat     :string
+updatedat     :string
+	  
+}
+
+
+
+
+export const FI02CLOP_AS4List: FI02CLOP_AS4[] = [
+  {             
+id            :"x",
+usrnme        :"x",
+poltype       :"x",
+chdrnum       :"x",
+cnttype       :"x",
+expdat        :"x",
+claim         :"x",
+createdat     :"x",
+updatedat     :"x",
    
   }
   ];
+  
+  
   
   
     
