@@ -1,0 +1,35 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [],
+  "dev_command": "pnpm run dev",
+  "env_vars": {},
+  "experiments": null,
+  "git_remote": {
+    "repo_url": "s3://vida-prod-gitrepo/webdev-git/310519663662224399/nKdzqQJiTQXiQhujwHMEMV",
+    "access_key_id": "ASIAZV3A2ECZLRFB42A6",
+    "secret_access_key": "kj9QhUflk+t9CrwJhTdi9sEvHhubs9C7QXkiFOkw",
+    "session_token": "IQoJb3JpZ2luX2VjEKT//////////wEaCXVzLWVhc3QtMSJGMEQCIETPzmhhgIRFX1fgBOQRMe1DzIKqWj4OBjNO3QMJVV15AiAmtpnu8hJjiaca926UhoRvf+dBD4wbv4DRn+kzT+rW1yr2AwhtEAQaDDY2NTM4NjA5ODg2NiIMoZK12mGpk9tz2MhzKtMDs4h6dfmb/2+mCnWm1haEiA4TeOv5LaYkbuZ1cabgdMFb/WJY1BzFkd01+SUBihTOGCmB1TBVmcDK7VjI6DkeA8FmUvZPswfkuTxVRmlBOhWpZHr2SQjUFki2/DTnXA0Thvmu+MMiXOITEBGFRjFhyP3/G8hdOgOU9WXi3fjVjqpFxFTKrWGxnmFHzFaL2SZI6BfPzIVxWn+9wke+IYfUOCn271RyY+b4N1/cXln04UUR25Gd/RT50IWsrduVBuYtXXjdHSxHBJ12hJickF4pYidO5FnO99qVoIPMcNsxpk59xCyrdkPXR4nfB6agaFLQAFp7zxkML0zpz4EMDdmmzX7sfnB059R8MJQMNeDEjUZrdgSwqcx0LiOGpeaCtTssbEoPkD0bzQ52uHSqSdOtAZkcKU7jWSg4bl1fkVwqaj0cyGavkl1UYTBMSuPfwLDzQ6HA95rGpI/fiDZJBQv6x4N7gAC5S/SRRdP3DjkJji/pWXb4vL5NBlsjvpEHM9MJ6Xa5neeG88YgEVyWtDQxNRTJ7QLrY1MnV99uMQWKzhgzbE7c5Ozw5CLSt5oT4Z571NwdwjyU/v1wiiyGla2vP90ecfQxmy6jgXaUFY0lMZAMWIwwobWa0AY6ngFvwOSt/yvcE2v67eCjKMHS/IiYfDCBjM425+pdTyRrWbk0wRCmzlgeQ+tUzl/0zftzyyg5RKHVX73KvnDUOugJfL8tajW2ZNZl/d0nGgsz5BscnOfVFLKVX479jiglLW27lRNjW813mvEyBP7SzgVTIdnMvMpbr6uuQkDPKVzQQaNMBtougG+O5ce8jI//073AJvxPcODhkxde3v7XgQ==",
+    "expiration": "2026-05-15T16:01:37.000Z"
+  },
+  "name": "hospital-management",
+  "path": "/home/ubuntu/hospital-management",
+  "port": 3000,
+  "secrets": {
+    "BUILT_IN_FORGE_API_KEY": "FbhsUbCVoZ4xhQ6d3wDCgK",
+    "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
+    "JWT_SECRET": "f8biiqGKMF7GuVFnrh6wzj",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "Kraiwut Pankham",
+    "OWNER_OPEN_ID": "9QEJHVYqgNUc5v5YLfWAHm",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "6eb93cdb-719c-49a3-9192-d2e20f644367",
+    "VITE_APP_ID": "nKdzqQJiTQXiQhujwHMEMV",
+    "VITE_APP_LOGO": "",
+    "VITE_APP_TITLE": "Hospital Management System",
+    "VITE_FRONTEND_FORGE_API_KEY": "bTBHGt7Tf8yAeiBtMQpLxM",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im"
+  },
+  "template_id": "web-static",
+  "test_command": "pnpm test"
+}
