@@ -1847,8 +1847,465 @@ updatedat     :"x",
   }
   ];
   
+
+
   
-  
-  
-    
+  export interface GRPWRK_AS4 {
+id            :string
+usrnme        :string
+poltype       :string
+chdrnum       :string
+cnttype       :string
+expdat        :string
+claim         :string
+createdat     :string
+updatedat     :string
+	  
+}
+
+
+
+
+export const GRPWRK_AS4List: GRPWRK_AS4[] = [
+  {             
+id            :"x",
+usrnme        :"x",
+poltype       :"x",
+chdrnum       :"x",
+cnttype       :"x",
+expdat        :"x",
+claim         :"x",
+createdat     :"x",
+updatedat     :"x",
    
+  }
+  ];
+  
+  
+  
+  export interface HEAD_AS4 {
+id        :string
+polno     :string
+effdat    :string
+enddat    :string
+cnttyp    :string
+name      :string
+addr      :string
+add1      :string
+add2      :string
+add3      :string
+add4      :string
+prvid     :string
+zipcod    :string
+phone     :string
+plan      :string
+calc      :string
+cala      :string
+usrnme    :string
+utime     :string
+createdat :string
+updatedat :string
+	  
+}
+
+
+
+
+export const HEAD_AS4List: HEAD_AS4[] = [
+  {             
+id        :"x",
+polno     :"x",
+effdat    :"x",
+enddat    :"x",
+cnttyp    :"x",
+name      :"x",
+addr      :"x",
+add1      :"x",
+add2      :"x",
+add3      :"x",
+add4      :"x",
+prvid     :"x",
+zipcod    :"x",
+phone     :"x",
+plan      :"x",
+calc      :"x",
+cala      :"x",
+usrnme    :"x",
+utime     :"x",
+createdat :"x",
+updatedat :"x",
+   
+  }
+  ];
+  
+  
+  
+  export interface HELBFT_AS4 {
+id       :string; 
+bftid    :string; 
+ptnid    :string; 
+desct    :string; 
+desce    :string; 
+cntdte   :string; 
+active   :string; 
+usrnme   :string; 
+utime    :string; 
+createdat:string; 
+updatedat:string; 
+	  
+}
+
+
+
+
+export const  HELBFT_AS4List: HELBFT_AS4[] = [
+  {             
+id       :"x",
+bftid    :"x",
+ptnid    :"x",
+desct    :"x",
+desce    :"x",
+cntdte   :"x",
+active   :"x",
+usrnme   :"x",
+utime    :"x",
+createdat:"x",
+updatedat:"x",
+   
+  }
+  ];
+
+  
+  export interface HELGRP_AS4 {
+id          :string;
+polno       :string;
+heffdte     :string;
+henddte     :string;
+grpid       :string;
+szeid       :string;
+riskno      :string;
+grpnme      :string;
+premperyear :string;
+usrnme      :string;
+utime       :string;
+createdat   :string;
+updatedat   :string;
+	  
+}
+
+
+
+
+export const  HELGRP_AS4List: HELGRP_AS4[] = [
+  {             
+id          : "x",
+polno       : "x",
+heffdte     : "x",
+henddte     : "x",
+grpid       : "x",
+szeid       : "x",
+riskno      : "x",
+grpnme      : "x",
+premperyear : "x",
+usrnme      : "x",
+utime       : "x",
+createdat   : "x",
+updatedat   : "x",
+   
+  }
+  ];
+  
+  
+  
+  export interface HELGRPSZE_AS4 {
+id        :string;
+szeid     :string;
+szenme    :string;
+createdat :string;
+updatedat :string;
+	  
+}
+
+
+
+
+export const  HELGRPSZE_AS4List: HELGRPSZE_AS4[] = [
+  {             
+id        :"x",
+szeid     :"x",
+szenme    :"x",
+createdat :"x",
+updatedat :"x",
+   
+  }
+  ];
+  
+
+  
+  export interface HELMAPPLN_AS4 {
+	id        :string ;
+	bftid     :string ;
+	plnid     :string ;
+	cntdte    :string ;
+	prem      :string ;
+	usrnme    :string ;
+	utime     :string ;
+	createdat :string ;
+	updatedat :string ;
+	  
+}
+
+
+
+
+export const  HELMAPPLN_AS4List: HELMAPPLN_AS4[] = [
+  {             
+	id        : "x",
+	bftid     : "x",
+	plnid     : "x",
+	cntdte    : "x",
+	prem      : "x",
+	usrnme    : "x",
+	utime     : "x",
+	createdat : "x",
+	updatedat : "x",
+   
+  }
+  ];
+  
+  
+  
+  export interface HELPREMGRP_AS4 {
+	id          :string;
+szeid       :string;
+ptnid       :string;
+plnid       :string;
+prem        :string;
+usrnme      :string;
+utime       :string;
+createdat   :string;
+updatedat   :string;
+	  
+}
+
+
+
+
+export const  HELPREMGRP_AS4List: HELPREMGRP_AS4[] = [
+  {             
+	id      : "x",
+szeid       : "x",
+ptnid       : "x",
+plnid       : "x",
+prem        : "x",
+usrnme      : "x",
+utime       : "x",
+createdat   : "x",
+updatedat   : "x",
+   
+  }
+  ];
+
+  
+  export interface HELPTN_AS4 {
+	id               :string;
+ptnid            :string;
+plnid            :string;
+eptnnme          :string;
+tptnnme          :string;
+active           :string;
+ptname           :string;
+usrnme           :string;
+utime            :string;
+mobilecovergroup :string;
+mobilecoverseq   :string;
+createdat        :string;
+updatedat        :string;
+	  
+}
+
+
+
+
+export const  HELPTN_AS4List: HELPTN_AS4[] = [
+  {             
+	id           : "x",
+ptnid            : "x",
+plnid            : "x",
+eptnnme          : "x",
+tptnnme          : "x",
+active           : "x",
+ptname           : "x",
+usrnme           : "x",
+utime            : "x",
+mobilecovergroup : "x",
+mobilecoverseq   : "x",
+createdat        : "x",
+updatedat        : "x",
+   
+  }
+  ];
+
+
+  
+  export interface HOSP_AS4 {
+	id        :string;
+hno       :string;
+pno       :string;
+grphos    :string;
+hname     :string;
+createdat :string;
+updatedat :string;
+	  
+}
+
+
+
+
+export const  HOSP_AS4List: HOSP_AS4[] = [
+  {             
+id        :string;
+hno       :string;
+pno       :string;
+grphos    :string;
+hname     :string;
+createdat :string;
+updatedat :string;
+   
+  }
+  ];
+  
+  
+  export interface MLST_DETAIL_AS4 {
+	id        :string;
+clmno     :string;
+conclm    :string;
+hcaseno   :string;
+dcaseno   :string;
+eid       :string;
+enddat    :string;
+admdat    :string;
+bckdat    :string;
+event     :string;
+payamt    :string;
+payee     :string;
+hoscde    :string;
+tpahosno  :string;
+tpahosnme :string;
+othlst    :string;
+usrnme    :string;
+active    :string;
+utime     :string;
+createdat :string;
+updatedat :string;
+	  
+}
+
+
+
+
+export const  MLST_DETAIL_AS4List: MLST_DETAIL_AS4[] = [
+  {             
+id        :"x",
+clmno     :"x",
+conclm    :"x",
+hcaseno   :"x",
+dcaseno   :"x",
+eid       :"x",
+enddat    :"x",
+admdat    :"x",
+bckdat    :"x",
+event     :"x",
+payamt    :"x",
+payee     :"x",
+hoscde    :"x",
+tpahosno  :"x",
+tpahosnme :"x",
+othlst    :"x",
+usrnme    :"x",
+active    :"x",
+utime     :"x",
+createdat :"x",
+updatedat :"x",
+   
+  }
+  ];
+
+  
+  export interface INSURANCE_AS4 {
+	id        :string;
+insur_id  :string;
+insurname :string;
+createdat :string;
+updatedat :string;
+	  
+}
+
+
+
+
+export const  INSURANCE_AS4List: INSURANCE_AS4[] = [
+  {             
+id        :"x",
+insur_id  :"x",
+insurname :"x",
+createdat :"x",
+updatedat :"x",
+   
+  }
+  ];
+
+  
+  export interface IT08CLOP_AS4 {
+	id        :string;
+usrnme    :string;
+poltype   :string;
+agntnum   :string;
+chdrnum   :string;
+cnttype   :string;
+expdat    :string;
+claim     :string;
+createdat :string;
+updatedat :string;
+	  
+}
+
+
+
+
+export const  IT08CLOP_AS4List: IT08CLOP_AS4[] = [
+  {             
+id        :"x",
+usrnme    :"x",
+poltype   :"x",
+agntnum   :"x",
+chdrnum   :"x",
+cnttype   :"x",
+expdat    :"x",
+claim     :"x",
+createdat :"x",
+updatedat :"x",
+  }
+  ];
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
