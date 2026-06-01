@@ -629,3 +629,1192 @@ updatedat :"x",
   }
   ];
   
+
+  export interface DV05S1_AS4 {
+id        :string;
+cnttyp    :string;
+polcnt    :string;
+premi     :string;
+createdat :string;
+updatedat :string;
+	  
+}
+
+
+
+
+export const DV05S1_AS4List: DV05S1_AS4[] = [
+  {             
+id        :"x",
+cnttyp    :"x",
+polcnt    :"x",
+premi     :"x",
+createdat :"x",
+updatedat :"x",
+	 
+   
+  }
+  ];
+  
+  export interface DV05409_AS4 {
+id        :string;
+cnttyp    :string;
+trncod    :string;
+edcnt     :string;
+edpremi   :string;
+createdat :string;
+updatedat :string;
+	  
+}
+
+
+
+
+export const DV05409_AS4List: DV05409_AS4[] = [
+  {             
+id        :"x",
+cnttyp    :"x",
+trncod    :"x",
+edcnt     :"x",
+edpremi   :"x",
+createdat :"x",
+updatedat :"x",  
+  }
+  ];
+  
+  export interface DV05413_AS4 {
+id              :string;
+cnttyp          :string;
+trncod          :string;
+recnt           :string;
+repress         :string;
+createdat       :string;
+updatedat       :string;
+	  
+}
+
+
+
+
+export const DV05413_AS4List: DV05413_AS4[] = [
+  {             
+id              :"x",
+cnttyp          :"x",
+trncod          :"x",
+recnt           :"x",
+repress         :"x",
+createdat       :"x",
+updatedat       :"x",
+	 
+   
+  }
+  ];
+  
+
+  export interface EMP_Address_AS4 {
+id                   :string;
+cpolno               :string;
+iempid               :string;
+ctype                :string;
+iseq                 :string;
+cno                  :string;
+cbuilding            :string;
+cfloor               :string;
+croom                :string;
+cmoo                 :string;
+cvillage             :string;
+csoi                 :string;
+croad                :string;
+cdistrictid          :string;
+cdistrict            :string;
+cdistricten          :string;
+ccityid              :string;
+ccity                :string;
+ccityen              :string;
+cprovinceid          :string;
+cprovince            :string;
+cprovinceen          :string;
+ccountryid           :string;
+ccountry             :string;
+ccountryen           :string;
+czipcode             :string;
+caddress1            :string;
+caddress2            :string;
+caddress3            :string;
+caddress4            :string;
+creused              :string;
+cisactive            :string;
+dcreated             :string;
+dmodified            :string;
+ccountryoforiginid   :string;
+ccountryoforigin     :string;
+ccountryoforiginen   :string;
+createdat            :string;
+updatedat            :string;
+	  
+}
+
+
+
+
+export const EMP_Address_AS4List: EMP_Address_AS4[] = [
+  {             
+id                   :"x",
+cpolno               :"x",
+iempid               :"x",
+ctype                :"x",
+iseq                 :"x",
+cno                  :"x",
+cbuilding            :"x",
+cfloor               :"x",
+croom                :"x",
+cmoo                 :"x",
+cvillage             :"x",
+csoi                 :"x",
+croad                :"x",
+cdistrictid          :"x",
+cdistrict            :"x",
+cdistricten          :"x",
+ccityid              :"x",
+ccity                :"x",
+ccityen              :"x",
+cprovinceid          :"x",
+cprovince            :"x",
+cprovinceen          :"x",
+ccountryid           :"x",
+ccountry             :"x",
+ccountryen           :"x",
+czipcode             :"x",
+caddress1            :"x",
+caddress2            :"x",
+caddress3            :"x",
+caddress4            :"x",
+creused              :"x",
+cisactive            :"x",
+dcreated             :"x",
+dmodified            :"x",
+ccountryoforiginid   :"x",
+ccountryoforigin     :"x",
+ccountryoforiginen   :"x",
+createdat            :"x",
+updatedat            :"x",
+  }
+  ];
+  
+
+  export interface EMP_API_AS4 {
+id                 :string;
+cpolno             :string;
+polno              :string;
+refno              :string;
+cpo                :string;
+status             :string;
+enddat             :string;
+utime              :string;
+effdat             :string;
+eid                :string;
+henddte            :string;
+fcode              :string;
+fname              :string;
+ename              :string;
+sname              :string;
+pid                :string;
+age                :string;
+gender             :string;
+add1               :string;
+add2               :string;
+add3               :string;
+add4               :string;
+prvid              :string;
+zipcod             :string;
+phone              :string;
+base               :string;
+hosp               :string;
+pos                :string;
+prem               :string;
+basesp1            :string;
+basesp2            :string;
+ipd                :string;
+opd                :string;
+benefit            :string;
+terdat             :string;
+terprem            :string;
+live               :string;
+misc               :string;
+usrnme             :string;
+cardid             :string;
+bcis               :string;
+ptype              :string;
+heffdte            :string;
+pospck             :string;
+chgdte             :string;
+hospsp1            :string;
+hospsp2            :string;
+terrorize          :string;
+protest            :string;
+accicremate        :string;
+sickcremate        :string;
+sickoracci         :string;
+diebyacci          :string;
+hospterro          :string;
+hospprot           :string;
+diebypubveh        :string;
+diebypubbui        :string;
+hosppubveh         :string;
+hosppubbui         :string;
+certid             :string;
+losofbag           :string;
+birthday           :string;
+homcontry          :string;
+areacover          :string;
+deduct             :string;
+institute          :string;
+campus             :string;
+faculty            :string;
+degree             :string;
+department         :string;
+officerid          :string;
+bankacc            :string;
+banknme            :string;
+nationality        :string;
+confirmstatus      :string;
+define3            :string;
+define4            :string;
+email              :string;
+rdconsent          :string;
+pdpaproductconsent :string;
+pdpapartnerconsent :string;
+addrtype           :string;
+addrno             :string;
+building           :string;
+floor              :string;
+room               :string;
+moo                :string;
+village            :string;
+soi                :string;
+road               :string;
+district           :string;
+city               :string;
+province           :string;
+country            :string;
+beneficiaryseq1    :string;
+firstname1         :string;
+lastname1          :string;
+relationid1        :string;
+relation1          :string;
+mobile1            :string;
+beneficiaryseq2    :string;
+firstname2         :string;
+lastname2          :string;
+relationid2        :string;
+relation2          :string;
+mobile2            :string;
+paidseq            :string;
+paidcode           :string;
+paidtype           :string;
+paidamount         :string;
+paidcurrency       :string;
+paidresult         :string;
+paidnote           :string;
+paidby             :string;
+paiduser           :string;
+paiddate           :string;
+payrefno           :string;
+idtype             :string;
+termconsent        :string;
+statussynce        :string;
+createdat          :string;
+updatedat          :string;
+	  
+}
+
+
+
+
+export const EMP_API_AS4List: EMP_API_AS4[] = [
+  {             
+id                 :"x",
+cpolno             :"x",
+polno              :"x",
+refno              :"x",
+cpo                :"x",
+status             :"x",
+enddat             :"x",
+utime              :"x",
+effdat             :"x",
+eid                :"x",
+henddte            :"x",
+fcode              :"x",
+fname              :"x",
+ename              :"x",
+sname              :"x",
+pid                :"x",
+age                :"x",
+gender             :"x",
+add1               :"x",
+add2               :"x",
+add3               :"x",
+add4               :"x",
+prvid              :"x",
+zipcod             :"x",
+phone              :"x",
+base               :"x",
+hosp               :"x",
+pos                :"x",
+prem               :"x",
+basesp1            :"x",
+basesp2            :"x",
+ipd                :"x",
+opd                :"x",
+benefit            :"x",
+terdat             :"x",
+terprem            :"x",
+live               :"x",
+misc               :"x",
+usrnme             :"x",
+cardid             :"x",
+bcis               :"x",
+ptype              :"x",
+heffdte            :"x",
+pospck             :"x",
+chgdte             :"x",
+hospsp1            :"x",
+hospsp2            :"x",
+terrorize          :"x",
+protest            :"x",
+accicremate        :"x",
+sickcremate        :"x",
+sickoracci         :"x",
+diebyacci          :"x",
+hospterro          :"x",
+hospprot           :"x",
+diebypubveh        :"x",
+diebypubbui        :"x",
+hosppubveh         :"x",
+hosppubbui         :"x",
+certid             :"x",
+losofbag           :"x",
+birthday           :"x",
+homcontry          :"x",
+areacover          :"x",
+deduct             :"x",
+institute          :"x",
+campus             :"x",
+faculty            :"x",
+degree             :"x",
+department         :"x",
+officerid          :"x",
+bankacc            :"x",
+banknme            :"x",
+nationality        :"x",
+confirmstatus      :"x",
+define3            :"x",
+define4            :"x",
+email              :"x",
+rdconsent          :"x",
+pdpaproductconsent :"x",
+pdpapartnerconsent :"x",
+addrtype           :"x",
+addrno             :"x",
+building           :"x",
+floor              :"x",
+room               :"x",
+moo                :"x",
+village            :"x",
+soi                :"x",
+road               :"x",
+district           :"x",
+city               :"x",
+province           :"x",
+country            :"x",
+beneficiaryseq1    :"x",
+firstname1         :"x",
+lastname1          :"x",
+relationid1        :"x",
+relation1          :"x",
+mobile1            :"x",
+beneficiaryseq2    :"x",
+firstname2         :"x",
+lastname2          :"x",
+relationid2        :"x",
+relation2          :"x",
+mobile2            :"x",
+paidseq            :"x",
+paidcode           :"x",
+paidtype           :"x",
+paidamount         :"x",
+paidcurrency       :"x",
+paidresult         :"x",
+paidnote           :"x",
+paidby             :"x",
+paiduser           :"x",
+paiddate           :"x",
+payrefno           :"x",
+idtype             :"x",
+termconsent        :"x",
+statussynce        :"x",
+createdat          :"x",
+updatedat          :"x",
+   
+  }
+  ];
+
+
+  export interface EMP_API_Request_AS4 {
+id                  :string;
+polo                :string;
+reno                :string;
+cpo                 :string;
+status              :string;
+edda                :string;
+utime               :string;
+effect              :string;
+eid                 :string;
+headnote            :string;
+xcode               :string;
+frame               :string;
+enate               :string;
+same                :string;
+pid                 :string;
+age                 :string;
+gender              :string;
+add1                :string;
+add2                :string;
+add3                :string;
+add4                :string;
+prvid               :string;
+zipcode             :string;
+phone               :string;
+base                :string;
+hosp                :string;
+pos                 :string;
+prem                :string;
+basest1             :string;
+bases2              :string;
+ipd                 :string;
+opd                 :string;
+benefit             :string;
+terdat              :string;
+terprem             :string;
+live                :string;
+misc                :string;
+usrnme              :string;
+cardid              :string;
+bcis                :string;
+ptype               :string;
+heffdte             :string;
+pospck              :string;
+chgdte              :string;
+hospsp1             :string;
+hospsp2             :string;
+terrorize           :string;
+protest             :string;
+accicremate         :string;
+sickcremate         :string;
+sickoracci          :string;
+diebyacci           :string;
+hospterro           :string;
+hospprot            :string;
+diebypubveh         :string;
+diebypubbui         :string;
+hosppubveh          :string;
+hosppubbui          :string;
+certid              :string;
+losofbag            :string;
+birthday            :string;
+homcontry           :string;
+areacover           :string;
+deduct              :string;
+institute           :string;
+campus              :string;
+faculty             :string;
+degree              :string;
+department          :string;
+officerid           :string;
+bankacc             :string;
+banknme             :string;
+nationality         :string;
+confirmstatus       :string;
+define3             :string;
+define4             :string;
+email               :string;
+rdconsent           :string;
+papaproductconsent  :string;
+papapartnerconsent  :string;
+addrtype            :string;
+addrno              :string;
+building            :string;
+floor               :string;
+room                :string;
+moo                 :string;
+village             :string;
+soi                 :string;
+road                :string;
+district            :string;
+city                :string;
+province            :string;
+country             :string;
+beneficiaryseq1     :string;
+firstname1          :string;
+lastname1           :string;
+relationid1         :string;
+relation1           :string;
+mobile1             :string;
+beneficiaryseq2     :string;
+firstname2          :string;
+lastname2           :string;
+relationid2         :string;
+relation2           :string;
+mobile2             :string;
+paidseq             :string;
+paidcode            :string;
+paidtype            :string;
+paidamount          :string;
+paidcurrency        :string;
+paidresult          :string;
+paidnote            :string;
+paidby              :string;
+paiduser            :string;
+paiddate            :string;
+payrefno            :string;
+guid                :string;
+statusreq           :string;
+errdesc             :string;
+idtype              :string;
+termconsent         :string;
+createdat           :string;
+updatedat           :string;
+	  
+}
+
+
+
+
+export const EMP_API_Request_AS4List: EMP_API_Request_AS4[] = [
+  {             
+id                  :"x",
+polo                :"x",
+reno                :"x",
+cpo                 :"x",
+status              :"x",
+edda                :"x",
+utime               :"x",
+effect              :"x",
+eid                 :"x",
+headnote            :"x",
+xcode               :"x",
+frame               :"x",
+enate               :"x",
+same                :"x",
+pid                 :"x",
+age                 :"x",
+gender              :"x",
+add1                :"x",
+add2                :"x",
+add3                :"x",
+add4                :"x",
+prvid               :"x",
+zipcode             :"x",
+phone               :"x",
+base                :"x",
+hosp                :"x",
+pos                 :"x",
+prem                :"x",
+basest1             :"x",
+bases2              :"x",
+ipd                 :"x",
+opd                 :"x",
+benefit             :"x",
+terdat              :"x",
+terprem             :"x",
+live                :"x",
+misc                :"x",
+usrnme              :"x",
+cardid              :"x",
+bcis                :"x",
+ptype               :"x",
+heffdte             :"x",
+pospck              :"x",
+chgdte              :"x",
+hospsp1             :"x",
+hospsp2             :"x",
+terrorize           :"x",
+protest             :"x",
+accicremate         :"x",
+sickcremate         :"x",
+sickoracci          :"x",
+diebyacci           :"x",
+hospterro           :"x",
+hospprot            :"x",
+diebypubveh         :"x",
+diebypubbui         :"x",
+hosppubveh          :"x",
+hosppubbui          :"x",
+certid              :"x",
+losofbag            :"x",
+birthday            :"x",
+homcontry           :"x",
+areacover           :"x",
+deduct              :"x",
+institute           :"x",
+campus              :"x",
+faculty             :"x",
+degree              :"x",
+department          :"x",
+officerid           :"x",
+bankacc             :"x",
+banknme             :"x",
+nationality         :"x",
+confirmstatus       :"x",
+define3             :"x",
+define4             :"x",
+email               :"x",
+rdconsent           :"x",
+papaproductconsent  :"x",
+papapartnerconsent  :"x",
+addrtype            :"x",
+addrno              :"x",
+building            :"x",
+floor               :"x",
+room                :"x",
+moo                 :"x",
+village             :"x",
+soi                 :"x",
+road                :"x",
+district            :"x",
+city                :"x",
+province            :"x",
+country             :"x",
+beneficiaryseq1     :"x",
+firstname1          :"x",
+lastname1           :"x",
+relationid1         :"x",
+relation1           :"x",
+mobile1             :"x",
+beneficiaryseq2     :"x",
+firstname2          :"x",
+lastname2           :"x",
+relationid2         :"x",
+relation2           :"x",
+mobile2             :"x",
+paidseq             :"x",
+paidcode            :"x",
+paidtype            :"x",
+paidamount          :"x",
+paidcurrency        :"x",
+paidresult          :"x",
+paidnote            :"x",
+paidby              :"x",
+paiduser            :"x",
+paiddate            :"x",
+payrefno            :"x",
+guid                :"x",
+statusreq           :"x",
+errdesc             :"x",
+idtype              :"x",
+termconsent         :"x",
+createdat           :"x",
+updatedat           :"x",
+  }
+  ];
+  
+  
+export interface EMP_AS4 {
+id            :string;
+polno         :string;
+refno         :string;
+cpo           :string;
+status        :string;
+enddat        :string;
+utime         :string;
+effdat        :string;
+eid           :string;
+henddte       :string;
+id            :string;
+fcode         :string;
+fname         :string;
+ename         :string;
+sname         :string;
+pid           :string;
+age           :string;
+gender        :string;
+add1          :string;
+add2          :string;
+add3          :string;
+add4          :string;
+prvid         :string;
+zipcod        :string;
+phone         :string;
+base          :string;
+hosp          :string;
+pos           :string;
+prem          :string;
+basesp1       :string;
+basesp2       :string;
+ipd           :string;
+opd           :string;
+benefit       :string;
+terdat        :string;
+terprem       :string;
+live          :string;
+misc          :string;
+usrnme        :string;
+cardid        :string;
+bcis          :string;
+ptype         :string;
+heffdte       :string;
+pospck        :string;
+chgdte        :string;
+hospsp1       :string;
+hospsp2       :string;
+terrorize     :string;
+protest       :string;
+accicremate   :string;
+sickcremate   :string;
+sickoracci    :string;
+diebyacci     :string;
+hospterro     :string;
+hospprot      :string;
+diebypubveh   :string;
+diebypubbui   :string;
+hosppubveh    :string;
+hosppubbui    :string;
+certid        :string;
+losofbag      :string;
+birthday      :string;
+homcontry     :string;
+areacover     :string;
+deduct        :string;
+institute     :string;
+campus        :string;
+faculty       :string;
+degree        :string;
+department    :string;
+officerid     :string;
+bankacc       :string;
+banknme       :string;
+synctime      :string;
+proposalid    :string;
+createdat     :string;
+updatedat     :string;
+	  
+}
+
+
+
+
+export const EMP_AS4List: EMP_AS4[] = [
+  {             
+id            : "x",
+polno         : "x",
+refno         : "x",
+cpo           : "x",
+status        : "x",
+enddat        : "x",
+utime         : "x",
+effdat        : "x",
+eid           : "x",
+henddte       : "x",
+id            : "x",
+fcode         : "x",
+fname         : "x",
+ename         : "x",
+sname         : "x",
+pid           : "x",
+age           : "x",
+gender        : "x",
+add1          : "x",
+add2          : "x",
+add3          : "x",
+add4          : "x",
+prvid         : "x",
+zipcod        : "x",
+phone         : "x",
+base          : "x",
+hosp          : "x",
+pos           : "x",
+prem          : "x",
+basesp1       : "x",
+basesp2       : "x",
+ipd           : "x",
+opd           : "x",
+benefit       : "x",
+terdat        : "x",
+terprem       : "x",
+live          : "x",
+misc          : "x",
+usrnme        : "x",
+cardid        : "x",
+bcis          : "x",
+ptype         : "x",
+heffdte       : "x",
+pospck        : "x",
+chgdte        : "x",
+hospsp1       : "x",
+hospsp2       : "x",
+terrorize     : "x",
+protest       : "x",
+accicremate   : "x",
+sickcremate   : "x",
+sickoracci    : "x",
+diebyacci     : "x",
+hospterro     : "x",
+hospprot      : "x",
+diebypubveh   : "x",
+diebypubbui   : "x",
+hosppubveh    : "x",
+hosppubbui    : "x",
+certid        : "x",
+losofbag      : "x",
+birthday      : "x",
+homcontry     : "x",
+areacover     : "x",
+deduct        : "x",
+institute     : "x",
+campus        : "x",
+faculty       : "x",
+degree        : "x",
+department    : "x",
+officerid     : "x",
+bankacc       : "x",
+banknme       : "x",
+synctime      : "x",
+proposalid    : "x",
+createdat     : "x",
+updatedat     : "x",
+   
+  }
+  ];
+
+
+  export interface Emp_Client_AS4 {
+id               :string;  
+polno            :string;
+cpolno           :string;
+iempid           :string;
+ctype            :string;
+iseq             :string;
+cinitgroup       :string;
+cinitid          :string;
+cinit            :string;
+cfirstname       :string;
+cmiddlename      :string;
+clastname        :string;
+cinitiden        :string;
+ciniten          :string;
+cfirstnameen     :string;
+cmiddlenameen    :string;
+clastnameen      :string;
+clongname1       :string;
+clongname2       :string;
+clongname3       :string;
+clongname4       :string;
+cidno            :string;
+cidtype          :string;
+cidexpired       :string;
+dbirth           :string;
+crace            :string;
+cnationality     :string;
+cmarital         :string;
+csex             :string;
+coccupationid    :string;
+coccupation      :string;
+cjobkind         :string;
+nincome          :string;
+chomephone       :string;
+cofficephone     :string;
+cfax             :string;
+cmobile          :string;
+cemail           :string;
+cbranchcode      :string;
+cbranchname      :string;
+cclientmt        :string;
+crdconsent       :string;
+crdtaxid         :string;
+drdconsentdate   :string;
+cisactive        :string;
+dcreated         :string;
+createdat        :string;
+updatedat        :string;
+	  
+}
+
+
+
+
+export const Emp_Client_AS4List: Emp_Client_AS4[] = [
+  {             
+id               : "x",  
+polno            : "x",
+cpolno           : "x",
+iempid           : "x",
+ctype            : "x",
+iseq             : "x",
+cinitgroup       : "x",
+cinitid          : "x",
+cinit            : "x",
+cfirstname       : "x",
+cmiddlename      : "x",
+clastname        : "x",
+cinitiden        : "x",
+ciniten          : "x",
+cfirstnameen     : "x",
+cmiddlenameen    : "x",
+clastnameen      : "x",
+clongname1       : "x",
+clongname2       : "x",
+clongname3       : "x",
+clongname4       : "x",
+cidno            : "x",
+cidtype          : "x",
+cidexpired       : "x",
+dbirth           : "x",
+crace            : "x",
+cnationality     : "x",
+cmarital         : "x",
+csex             : "x",
+coccupationid    : "x",
+coccupation      : "x",
+cjobkind         : "x",
+nincome          : "x",
+chomephone       : "x",
+cofficephone     : "x",
+cfax             : "x",
+cmobile          : "x",
+cemail           : "x",
+cbranchcode      : "x",
+cbranchname      : "x",
+cclientmt        : "x",
+crdconsent       : "x",
+crdtaxid         : "x",
+drdconsentdate   : "x",
+cisactive        : "x",
+dcreated         : "x",
+createdat        : "x",
+updatedat        : "x",
+   
+  }
+  ];
+
+  export interface Emp_Lot_AS4 {
+id              :string;
+emplotid        :string;
+id              :string;
+title           :string;
+ename           :string;
+sname           :string;
+age             :string;
+gender          :string;
+pos             :string;
+benefitname     :string;
+effdat          :string;
+areacover       :string;
+lotno_cardid    :string;
+vacseq          :string;
+pid             :string;
+phone           :string;
+campus          :string;
+birthday        :string;
+bankacc         :string;
+banknme         :string;
+usrnme          :string;
+titlecode       :string;
+filename        :string;
+transstatus     :string;
+transferresult  :string;
+transferdate    :string;
+createdat       :string;
+updatedat       :string;
+	  
+}
+
+
+
+
+export const Emp_Lot_AS4List: Emp_Lot_AS4[] = [
+  {             
+id              : "x",
+emplotid        : "x",
+id              : "x",
+title           : "x",
+ename           : "x",
+sname           : "x",
+age             : "x",
+gender          : "x",
+pos             : "x",
+benefitname     : "x",
+effdat          : "x",
+areacover       : "x",
+lotno_cardid    : "x",
+vacseq          : "x",
+pid             : "x",
+phone           : "x",
+campus          : "x",
+birthday        : "x",
+bankacc         : "x",
+banknme         : "x",
+usrnme          : "x",
+titlecode       : "x",
+filename        : "x",
+transstatus     : "x",
+transferresult  : "x",
+transferdate    : "x",
+createdat       : "x",
+updatedat       : "x",
+   
+  }
+  ];
+  
+  
+ 
+  export interface EMP_OPTIONAL_AS4 {
+id                 :string;
+nationality        :string;
+confirmstatus      :string;
+define3            :string;
+define4            :string;
+email              :string;
+rdconsent          :string;
+pdpaproductconsent :string;
+pdpapartnerconsent :string;
+addrtype           :string;
+addrno             :string;
+building           :string;
+floor              :string;
+room               :string;
+moo                :string;
+village            :string;
+soi                :string;
+road               :string;
+district           :string;
+city               :string;
+province           :string;
+country            :string;
+beneficiaryseq1    :string;
+firstname1         :string;
+lastname1          :string;
+relationid1        :string;
+relation1          :string;
+mobile1            :string;
+beneficiaryseq2    :string;
+firstname2         :string;
+lastname2          :string;
+relationid2        :string;
+relation2          :string;
+mobile2            :string;
+paidseq            :string;
+paidcode           :string;
+paidtype           :string;
+paidamount         :string;
+paidcurrency       :string;
+paidresult         :string;
+paidnote           :string;
+paidby             :string;
+paiduser           :string;
+paiddate           :string;
+payrefno           :string;
+officerid          :string;
+idtype             :string;
+termconsent        :string;
+createdat          :string;
+updatedat          :string;
+	  
+}
+
+
+
+
+export const EMP_OPTIONAL_AS4List: EMP_OPTIONAL_AS4[] = [
+  {             
+id                 :"x",
+nationality        :"x",
+confirmstatus      :"x",
+define3            :"x",
+define4            :"x",
+email              :"x",
+rdconsent          :"x",
+pdpaproductconsent :"x",
+pdpapartnerconsent :"x",
+addrtype           :"x",
+addrno             :"x",
+building           :"x",
+floor              :"x",
+room               :"x",
+moo                :"x",
+village            :"x",
+soi                :"x",
+road               :"x",
+district           :"x",
+city               :"x",
+province           :"x",
+country            :"x",
+beneficiaryseq1    :"x",
+firstname1         :"x",
+lastname1          :"x",
+relationid1        :"x",
+relation1          :"x",
+mobile1            :"x",
+beneficiaryseq2    :"x",
+firstname2         :"x",
+lastname2          :"x",
+relationid2        :"x",
+relation2          :"x",
+mobile2            :"x",
+paidseq            :"x",
+paidcode           :"x",
+paidtype           :"x",
+paidamount         :"x",
+paidcurrency       :"x",
+paidresult         :"x",
+paidnote           :"x",
+paidby             :"x",
+paiduser           :"x",
+paiddate           :"x",
+payrefno           :"x",
+officerid          :"x",
+idtype             :"x",
+termconsent        :"x",
+createdat          :"x",
+updatedat          :"x",
+  }
+  ];
+  
+
+  export interface EmpBnf_AS4 {
+id              :string;
+sempcovidid     :string;
+sempbnfid       :string;
+sbeneficiaryseq :string;
+sfirstname      :string;
+slastname       :string;
+srelationid     :string;
+srelation       :string;
+smobile         :string;
+createdat       :string;
+updatedat       :string;
+	  
+}
+
+
+
+
+export const EmpBnf_AS4List: EmpBnf_AS4[] = [
+  {             
+id              :"x",
+sempcovidid     :"x",
+sempbnfid       :"x",
+sbeneficiaryseq :"x",
+sfirstname      :"x",
+slastname       :"x",
+srelationid     :"x",
+srelation       :"x",
+smobile         :"x",
+createdat       :"x",
+updatedat       :"x",
+   
+  }
+  ];
+  
+  
+    
+   
