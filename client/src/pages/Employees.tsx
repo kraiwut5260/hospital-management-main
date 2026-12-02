@@ -181,6 +181,13 @@ function EmployeeModal({
                 { icon: Calendar, label: "Join Date", value: employee.joinDate },
                 { icon: DollarSign, label: "Salary", value: `$${employee.salary.toLocaleString()}` },
                 { icon: Award, label: "License", value: employee.licenseNumber || "N/A" },
+  { icon: Award, label: "License2", value: employee.licenseNumber || "N/A" },
+    { icon: Award, label: "License3", value: employee.licenseNumber || "N/A" },
+      { icon: Award, label: "License4", value: employee.licenseNumber || "N/A" },
+        { icon: Award, label: "License5", value: employee.licenseNumber || "N/A" },
+          { icon: Award, label: "License6", value: employee.licenseNumber || "N/A" },
+            { icon: Award, label: "License7", value: employee.licenseNumber || "N/A" },
+
               ].map(({ icon: Icon, label, value }) => (
                 <div key={label} className="flex items-start gap-2.5">
                   <div className="p-1.5 rounded-md bg-primary/8 mt-0.5">
@@ -200,6 +207,20 @@ function EmployeeModal({
                 <p className="text-sm font-medium text-foreground">{employee.specialization}</p>
               </div>
             )}
+
+                {employee.specialization && (
+              <div className="p-3 rounded-lg bg-accent/50">
+                <p className="text-xs text-muted-foreground mb-1">Specialization2</p>
+                <p className="text-sm font-medium text-foreground">{employee.specialization}</p>
+              </div>
+            )}
+
+                {employee.specialization && (
+              <div className="p-3 rounded-lg bg-accent/50">
+                <p className="text-xs text-muted-foreground mb-1">Specialization3</p>
+                <p className="text-sm font-medium text-foreground">{employee.specialization}</p>
+              </div>
+            )}
           </div>
         )}
 
@@ -213,6 +234,7 @@ function EmployeeModal({
               { field: "joinDate", label: "Join Date", type: "date" },
               { field: "licenseNumber", label: "License Number", type: "text", placeholder: "MD-CA-00000" },
               { field: "specialization", label: "Specialization", type: "text", placeholder: "Cardiology" },
+                { field: "specialization2", label: "Specialization22", type: "text", placeholder: "Cardiology" },
             ].map(({ field, label, type, placeholder }) => (
               <div key={field}>
                 <Label className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">

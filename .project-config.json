@@ -13,7 +13,7 @@
   },
   "name": "hospital-management",
   "path": "/home/ubuntu/hospital-management",
-  "port": 3000,
+  "port": 3007,
   "secrets": {
     "BUILT_IN_FORGE_API_KEY": "FbhsUbCVoZ4xhQ6d3wDCgK",
     "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
